@@ -1,0 +1,9 @@
+Config,Model,SMOTE,Cluster,CV_F1,Best_params
+RF | SMOTE | +cluster,Random Forest,True,True,0.9234947397353412,"{'max_depth': 8, 'min_samples_split': 5, 'n_estimators': 200}"
+RF | SMOTE | no cluster,Random Forest,True,False,0.9214195305503138,"{'max_depth': 8, 'min_samples_split': 2, 'n_estimators': 100}"
+RF | no SMOTE | +cluster,Random Forest,False,True,0.9258667494890194,"{'max_depth': 8, 'min_samples_split': 2, 'n_estimators': 200}"
+RF | no SMOTE | no cluster,Random Forest,False,False,0.9174237631163618,"{'max_depth': 8, 'min_samples_split': 5, 'n_estimators': 50}"
+XGB | SMOTE | +cluster,XGBoost,True,True,0.938655267585713,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50}"
+XGB | SMOTE | no cluster,XGBoost,True,False,0.9376471303004317,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 50}"
+XGB | no SMOTE | +cluster,XGBoost,False,True,0.9400918160786583,"{'learning_rate': 0.1, 'max_depth': 3, 'n_estimators': 50}"
+XGB | no SMOTE | no cluster,XGBoost,False,False,0.9399052730271951,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}"
